@@ -1,0 +1,12 @@
+name = "Hugo Musician Portfolio"
+license = "MIT"
+licenselink = "https://github.com/ShadowEmperor64/hugo-musician-portfolio/blob/master/LICENSE"
+description = "A personalised Hugo Framework theme for portfolios and information pages for a contemporary musician and composer."
+homepage = "https://github.com/ShadowEmperor64/hugo-musician-portfolio"
+tags = ['musician', 'portfolio', 'bootstrap', 'port-hugo', 'musician portfolio', 'gallery']
+features = ['bootstrap', 'responsive']
+min_version = "0.173.1"
+demosite = "https://alex@alexmonro.net"
+
+[author]
+name = "Alex Monro"

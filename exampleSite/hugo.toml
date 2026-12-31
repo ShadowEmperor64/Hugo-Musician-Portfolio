@@ -1,0 +1,132 @@
+baseURL = "url" #Put website url here
+title = "Title" #Put Website Title Here
+theme = ["hugo-musician-portfolio", "hugo-shortcode-gallery"] # Themes: Note that the hugo-shortcode-gallery will need to be installed as it does not come with my theme. Instructions at https://github.com/mfg92/hugo-shortcode-gallery. If you want that theme functionality, leave as is, but if you don't want the galleries, feel free to remove the second theme.
+
+[languages.en]
+    locale = "en-AU"
+    label = "English"
+
+
+############################## navigation ###############################
+#This is the navigation bar at the top. Edit it how you would like
+
+[[menu.main]]
+name = "Home"
+URL = "/"
+weight = 1
+
+[[menu.main]]
+name = "Biography"
+URL = "/biography"
+weight = 2
+
+[[menu.main]]
+name = "Concerts"
+URL = "/concerts"
+weight = 3
+
+[[menu.main]]
+name = "Compositions"
+URL = "/compositions"
+weight = 4
+
+[[menu.main]]
+name = "Videos"
+URL = "/videos"
+weight = 5
+
+[[menu.main]]
+name = "Concert Gallery"
+URL = "/gallery"
+weight = 6
+
+# Can add more navigation 
+
+
+[[menu.main]]
+name = "Contact"
+URL = "/contact"
+weight = 100
+
+
+
+#################### default parameters ################################
+[params]
+copyright = "Copyright &copy; Name" # Edit Name
+keywords = ["..."] # Add Search Keywords
+# Meta data
+description = "..." # Add Site Search Description
+author = "Name" # Add Author Name
+favicon = "/images/favicon.png" #Found in /themes/musician-portfolio/static/images/
+google_analytics = "G-ABCDEFG123" # Add google analytics
+default_image = "images/background.jpg" #Found in /themes/musician-portfolio/static/images/
+meta_image = "images/background.jpg" #Found in /themes/musician-portfolio/static/images/
+recaptchaSiteKey = "6Lf..." # Add recaptcha site key for contact page. Delete if not using contact page.
+contactFormScriptURL = "https://script.google.com/macros/s/" # Add contact form script url to send you the emails. Delete if not using contact page
+
+
+############################# social site ########################
+
+#Replace the urls with your social sites. Can add and remove social links in format below:
+
+[[params.social]]
+icon = "fab fa-instagram"
+link = "https://instagram.com/"
+
+[[params.social]]
+icon = "fab fa-youtube"
+link = "https://www.youtube.com/"
+
+[[params.social]]
+icon = "fab fa-spotify"
+link = "https://open.spotify.com/artist/"
+
+[[params.social]]
+icon = "fab fa-linkedin"
+link = "https://www.linkedin.com/in//"
+
+[[params.social]]
+icon = "fas fa-envelope"
+link = "mailto:email"
+
+
+contentDir = "content/english"
+weight = 1
+home = "Home"
+
+
+############################# Plugins ##############################
+
+# CSS Plugins
+[[params.plugins.css]]
+link = "https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+[[params.plugins.css]]
+link = "https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+[[params.plugins.css]]
+link = "https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.1.0/css/hover-min.css"
+[[params.plugins.css]]
+link = "https://fonts.googleapis.com/css?family=Rubik:300,400,500,700,900&display=swap"
+[[params.plugins.css]]
+link = "plugins/text-animation/text-animation.css"
+[[params.plugins.css]]
+link = "plugins/hugrid/hugrid.css"
+
+# JS Plugins
+[[params.plugins.js]]
+link = "https://code.jquery.com/jquery-3.7.1.min.js"
+[[params.plugins.js]]
+link = "https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.js"
+[[params.plugins.js]]
+link = "plugins/text-animation/text-animation.js"
+[[params.plugins.js]]
+link = "plugins/hugrid/hugrid.min.js"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[imaging.meta]
+    fields = ["**"]
+    sources = ["exif", "iptc", "xmp"]
+

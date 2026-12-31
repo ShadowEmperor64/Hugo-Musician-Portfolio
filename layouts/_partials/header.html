@@ -1,0 +1,37 @@
+<section class="header" id="header">
+  {{ if .Site.Params.enable_logo }}
+  <div class="logo">
+    <img
+      class="img-fluid"
+      src="{{ .Site.Params.logo_light | relURL }}"
+    />
+  </div>
+  {{ end }} {{ with hugo.Data.content.hero }}
+  <div class="hero-image">
+     <img src="{{ .bg_image | relURL }}" alt="background" />
+  </div>
+  <div class="container">
+    <div class="row content">
+      <div
+        class="col-lg-8 col-lg-offset-2 col-sm-8 col-sm-offset-2 head-container"
+      >
+        <div class="head-holder">
+          <h1 class="introduction-home">{{ .title | markdownify | emojify }}</h1>
+          <div class="animated-text">
+            <strong class="cd-headline clip">
+              <span class="cd-words-wrapper">
+                {{ range $index, $elements:= .occupations }} {{ if eq $index 0
+                }}
+                <b class="is-visible">{{ . }}</b>{{ else }}<b>{{ . }}</b>{{ end
+                }} {{ end }}
+              </span>
+            </strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  {{ end }}
+</section>
+
+

@@ -1,0 +1,683 @@
+/*--------------------------------
+  Start Header
+----------------------------------*/
+
+/* ========= Header ======= */
+
+.header {
+  background: rgb(15, 15, 15);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+  position: relative;
+  height: 100%;
+  min-height: 0px;
+}
+
+.header_biography {
+  background: rgb(15, 15, 15);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;   /* optional — remove if it causes scroll jank */
+  position: relative;
+  height: 60vh;                   /* ← change to vh instead of % — almost always fixes hero issues */
+  min-height: 300px;              /* safety net so it's never tiny on small screens */
+  width: 100vw;                   /* force full viewport width */
+  margin-left: calc(50% - 50vw);  /* center it by offsetting half viewport */
+  margin-right: calc(50% - 50vw);
+}
+
+/* If the above margin trick breaks layout, use this alternative (more modern): */
+.header_biography {
+  /* ... same as above ... */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-top: -1vw;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+  margin-bottom: 2rem;    
+}
+.header_concerts {
+  background: rgb(15, 15, 15);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;   /* optional — remove if it causes scroll jank */
+  position: relative;
+  height: 60vh;                   /* ← change to vh instead of % — almost always fixes hero issues */
+  min-height: 300px;              /* safety net so it's never tiny on small screens */
+  width: 100vw;                   /* force full viewport width */
+  margin-left: calc(50% - 50vw);  /* center it by offsetting half viewport */
+  margin-right: calc(50% - 50vw);
+}
+
+/* If the above margin trick breaks layout, use this alternative (more modern): */
+.header_concerts {
+  /* ... same as above ... */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-top: -1vw;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+  margin-bottom: 2rem;    
+}
+.header_compositions {
+  background: rgb(15, 15, 15);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;   /* optional — remove if it causes scroll jank */
+  position: relative;
+  height: 60vh;                   /* ← change to vh instead of % — almost always fixes hero issues */
+  min-height: 300px;              /* safety net so it's never tiny on small screens */
+  width: 100vw;                   /* force full viewport width */
+  margin-left: calc(50% - 50vw);  /* center it by offsetting half viewport */
+  margin-right: calc(50% - 50vw);
+}
+
+/* If the above margin trick breaks layout, use this alternative (more modern): */
+.header_compositions {
+  /* ... same as above ... */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-top: -1vw;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+  margin-bottom: 2rem;    
+}
+.header_gallery {
+  background: rgb(15, 15, 15);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;   /* optional — remove if it causes scroll jank */
+  position: relative;
+  height: 60vh;                   /* ← change to vh instead of % — almost always fixes hero issues */
+  min-height: 300px;              /* safety net so it's never tiny on small screens */
+  width: 100vw;                   /* force full viewport width */
+  margin-left: calc(50% - 50vw);  /* center it by offsetting half viewport */
+  margin-right: calc(50% - 50vw);
+}
+
+/* If the above margin trick breaks layout, use this alternative (more modern): */
+.header_gallery {
+  /* ... same as above ... */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-top: -1vw;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+  margin-bottom: 2rem;    
+}
+
+.header_photography {
+  background: rgb(15, 15, 15);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;   /* optional — remove if it causes scroll jank */
+  position: relative;
+  height: 60vh;                   /* ← change to vh instead of % — almost always fixes hero issues */
+  min-height: 300px;              /* safety net so it's never tiny on small screens */
+  width: 100vw;                   /* force full viewport width */
+  margin-left: calc(50% - 50vw);  /* center it by offsetting half viewport */
+  margin-right: calc(50% - 50vw);
+}
+
+/* If the above margin trick breaks layout, use this alternative (more modern): */
+.header_photography {
+  /* ... same as above ... */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-top: -1vw;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+  margin-bottom: 2rem;    
+}
+.header_videos {
+  background: rgb(15, 15, 15);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;   /* optional — remove if it causes scroll jank */
+  position: relative;
+  height: 60vh;                   /* ← change to vh instead of % — almost always fixes hero issues */
+  min-height: 300px;              /* safety net so it's never tiny on small screens */
+  width: 100vw;                   /* force full viewport width */
+  margin-left: calc(50% - 50vw);  /* center it by offsetting half viewport */
+  margin-right: calc(50% - 50vw);
+}
+
+/* If the above margin trick breaks layout, use this alternative (more modern): */
+.header_videos {
+  /* ... same as above ... */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-top: -1vw;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+  margin-bottom: 2rem;    
+}
+.header_press {
+  background: rgb(15, 15, 15);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;   /* optional — remove if it causes scroll jank */
+  position: relative;
+  height: 60vh;                   /* ← change to vh instead of % — almost always fixes hero issues */
+  min-height: 300px;              /* safety net so it's never tiny on small screens */
+  width: 100vw;                   /* force full viewport width */
+  margin-left: calc(50% - 50vw);  /* center it by offsetting half viewport */
+  margin-right: calc(50% - 50vw);
+}
+
+/* If the above margin trick breaks layout, use this alternative (more modern): */
+.header_press {
+  /* ... same as above ... */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-top: -1vw;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+  margin-bottom: 2rem;    
+}
+.header_repertoire {
+  background: rgb(15, 15, 15);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;   /* optional — remove if it causes scroll jank */
+  position: relative;
+  height: 60vh;                   /* ← change to vh instead of % — almost always fixes hero issues */
+  min-height: 300px;              /* safety net so it's never tiny on small screens */
+  width: 100vw;                   /* force full viewport width */
+  margin-left: calc(50% - 50vw);  /* center it by offsetting half viewport */
+  margin-right: calc(50% - 50vw);
+}
+
+/* If the above margin trick breaks layout, use this alternative (more modern): */
+.header_repertoire {
+  /* ... same as above ... */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-top: -1vw;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+  margin-bottom: 2rem;    
+}
+.header_collaborations {
+  background: rgb(15, 15, 15);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;   /* optional — remove if it causes scroll jank */
+  position: relative;
+  height: 60vh;                   /* ← change to vh instead of % — almost always fixes hero issues */
+  min-height: 300px;              /* safety net so it's never tiny on small screens */
+  width: 100vw;                   /* force full viewport width */
+  margin-left: calc(50% - 50vw);  /* center it by offsetting half viewport */
+  margin-right: calc(50% - 50vw);
+}
+
+/* If the above margin trick breaks layout, use this alternative (more modern): */
+.header_collaborations {
+  /* ... same as above ... */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-top: -1vw;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+  margin-bottom: 2rem;    
+}
+.header_contact {
+  background: rgb(15, 15, 15);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;   /* optional — remove if it causes scroll jank */
+  position: relative;
+  height: 60vh;                   /* ← change to vh instead of % — almost always fixes hero issues */
+  min-height: 300px;              /* safety net so it's never tiny on small screens */
+  width: 100vw;                   /* force full viewport width */
+  margin-left: calc(50% - 50vw);  /* center it by offsetting half viewport */
+  margin-right: calc(50% - 50vw);
+}
+
+/* If the above margin trick breaks layout, use this alternative (more modern): */
+.header_contact {
+  /* ... same as above ... */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-top: -1vw;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+  margin-bottom: 2rem;    
+}
+#particles-js {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+}
+
+.logo {
+  position: absolute;
+  z-index: 10;
+  top: 2px;
+  left: 40px;
+}
+
+.no-js .logo {
+  display: none;
+}
+
+.logo img {
+  width: 205px;
+}
+
+.owl-carousel.owl-full-width {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+.owl-carousel.owl-full-width .slider {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.owl-carousel.owl-full-width .slider img {
+  display: none;
+}
+
+.owl-full-width div {
+  height: 100%;
+}
+
+.header .slider::after,
+.header::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  margin: auto;
+  width: 100%;
+  height: 100%;
+  background: rgba(50, 50, 50, 0.6);
+  z-index: 9;
+}
+
+
+.slider-button {
+  position: absolute;
+  top: 49%;
+  height: 35px;
+  width: 35px;
+  z-index: 10;
+  border-radius: 100%;
+  text-align: center;
+  font-size: 29px;
+  border: 2px solid #999;
+  color: #999;
+  opacity: 0;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+.slider-prev-button {
+  left: 40px;
+  transform: translateX(15px);
+}
+
+.slider-next-button {
+  right: 40px;
+  transform: translateX(-15px);
+}
+
+.slider-button:hover {
+  background: #999;
+  color: #fff;
+}
+
+.header:hover .slider-button {
+  opacity: 1;
+  transform: translateX(0px);
+}
+
+.slider-prev-button .fa {
+  position: relative;
+  top: -6px;
+  left: -2px;
+}
+
+.slider-next-button .fa {
+  position: relative;
+  top: -6px;
+  left: 2px;
+}
+
+.head-container,
+.head-container-home {
+  display: table;
+  position: absolute;
+  top: 0;
+  left: 9%;
+  height: 100%;
+  color: white;
+  font-size: 30px;
+  font-family: 'Rubik', sans-serif !important;
+  font-weight: 300;
+  z-index: 10;
+}
+
+.head-holder,
+.head-holder-home {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+.introduction {
+  font-size: 60px;
+  font-weight: 600;
+}
+.introduction-home {
+  font-size: 60px;
+  font-weight: 600;
+}
+
+.typist-blink:after {
+  content: ' ';
+  display: inline-block;
+}
+
+.typist-blink > .selectedText {
+  display: none;
+}
+
+
+.button {
+  text-decoration: none;
+  color: #4d4d4d;
+  font-weight: 700;
+  margin-top: 15px;
+  display: inline-block;
+  border: 2px solid #4d4d4d;
+  padding: 7px 10px;
+}
+
+.button:hover {
+  background: #fff;
+  color: #fff !important;
+  border: 2px solid #fff;
+}
+
+input + label {
+  position: absolute;
+  top: 40px;
+  right: 40px;
+  height: 20px;
+  width: 34px;
+  z-index: 12;
+}
+
+.no-js input + label {
+  display: none;
+}
+
+#burger {
+  display: none;
+}
+
+input + label span {
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  top: 50%;
+  margin-top: -1px;
+  left: 0;
+  display: block;
+  background: #fff;
+  transition: 0.5s;
+}
+
+.navigation-icon:hover .burger-menu span {
+  background: #fff;
+}
+
+input + label span:first-child {
+  top: 0px;
+}
+
+input + label span:last-child {
+  top: 19px;
+}
+
+label:hover {
+  cursor: pointer;
+}
+
+input:checked + label span {
+  opacity: 0;
+  top: 50%;
+  background: #fff;
+}
+
+input:checked + label span:first-child {
+  opacity: 1;
+  transform: rotate(405deg);
+}
+
+input:checked + label span:last-child {
+  opacity: 1;
+  transform: rotate(-405deg);
+}
+
+/* ========= Full Screen Navigation ======= */
+
+.fullscreen-nav-container {
+  position: absolute;
+  top: 0;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+  display: none;
+  z-index: 11;
+  color: #fff;
+  font-family: 'Rubik', sans-serif;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.fullscreen-nav-container .container-fluid {
+  height: 100%;
+}
+
+.fullscreen-nav-container::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  margin: auto;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: -1;
+}
+
+.no-js .fullscreen-nav-container {
+  display: none;
+}
+
+.full-nav-container {
+  height: 100%;
+}
+
+.full-nav-holder {
+  height: 100%;
+  display: table;
+  width: 100%;
+  margin: auto;
+}
+
+.full-nav-content {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+.name {
+  text-align: center;
+}
+
+.first-name {
+  font-size: 50px;
+  font-weight: 400;
+  padding-bottom: 20px;
+}
+
+.last-name {
+  font-size: 100px;
+  font-weight: 600;
+  line-height: 1;
+  margin-bottom: 42px;
+}
+
+.occupation {
+  font-size: 18px;
+  font-weight: 400;
+  height: 30px;
+  overflow: hidden;
+}
+
+.occupation span {
+  display: inline-block;
+  color: #fff;
+  position: relative;
+  white-space: nowrap;
+  text-transform: uppercase;
+  font-size: 22px;
+  text-align: center;
+  top: 0;
+  left: 0;
+}
+
+@keyframes move {
+  0% {
+    top: 0px;
+  }
+  33% {
+    top: -30px;
+  }
+  67% {
+    top: -60px;
+  }
+}
+
+.fulscreen-nav {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.fullscreen-nav-holder {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: space-around;
+}
+
+.fullscreen-nav-holder div {
+  margin: 0px 10px;
+  transition: transform 0.2s;
+}
+
+.fullscreen-nav-holder div:hover {
+  transform: translateY(5px);
+}
+
+.fullscreen-nav-holder a {
+  color: white;
+  font-family: 'Rubik', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.full-nav-icon-holder {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.full-nav-icons {
+  display: inline-flex;
+  flex-wrap: wrap;
+  width: 300px;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.full-nav-icons div {
+  display: inline-block;
+}
+
+.full-nav-icons a,
+.to-top a {
+  text-decoration: none;
+  color: rgb(15, 15, 15);
+  font-size: 17px;
+}
+
+.full-nav-icons .fa.fa-facebook-f {
+  padding: 7px 10px;
+}
+
+.full-nav-icons .fa,
+.to-top .fa {
+  transition: all 0.3s;
+  background: #fff;
+  padding: 7px;
+}
+
+.full-nav-icons .fa:hover {
+  transform: translateY(5px);
+}
+
+
+/*--------------------------------
+  End Header
+----------------------------------*/

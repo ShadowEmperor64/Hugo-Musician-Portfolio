@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+  {{- partial "head.html" . -}}
+  <body>
+    <div id="page-wrapper">
+    {{ partial "contact-script.html" . }}
+    {{- block "main" . }}{{- end }}
+    {{- partial "scripts.html" . -}}
+    </div>
+  </body>
+</html>

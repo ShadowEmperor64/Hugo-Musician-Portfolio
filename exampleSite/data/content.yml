@@ -1,0 +1,52 @@
+  ########################## hero area ##########################
+
+hero:
+  title: "Website Name"
+  description: "Musician Description"
+  # animated text loop
+  occupations:
+    - 'Rotating'
+    - 'Tagline'
+    - 'Text'
+
+  # hero background image
+  bg_image: 'images/background.webp' # Found in static/images
+description: "Website search Description"
+
+announcements:
+  - title: "Tickets on sale"
+    message: "Announcement Countdown Details"
+    eventDate: "2999-12-31T23:00:00+10:00"
+    image: "images/Announcement.webp" #Found in static/images
+    buttonText: "More Details"
+    buttonURL: "" #Relevant linking
+
+########################### About ##################################
+about:
+  enable: true
+  images:
+    - src: 'images/biography.png'
+      link: '/biography'
+      text: 'Biography'
+    - src: 'images/concerts.png'
+      link: '/concerts'
+      text: 'Concerts'
+    - src: 'images/compositions.png'
+      link: '/compositions'
+      text: 'Compositions'
+    - src: 'images/videos.png'
+      link: '/videos'
+      text: 'Videos'
+    - src: 'images/gallery.png'
+      link: '/gallery'
+      text: 'Concert Gallery'   
+    - src: 'images/ensembles.png'
+      link: '/collaborations'
+      text: 'Collaborations'
+    - src: 'images/press.png'
+      link: '/press'
+      text: 'Press'
+    - src: 'images/repertoire.png'
+      link: '/repertoire'
+      text: 'Repertoire'
+  content: Example Text -- For inquiries about <strong> performances</strong>, <strong>composition commissions</strong>, or <strong>collaborations</strong>, <strong>[contact me here.](/contact) </strong> -- 

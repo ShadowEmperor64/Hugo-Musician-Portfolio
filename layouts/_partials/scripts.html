@@ -1,0 +1,27 @@
+{{ "<!-- JS Plugins -->" | safeHTML }} {{ range .Site.Params.plugins.js }}
+<script src="{{ .link | relURL }}"></script>
+{{ end }} {{ "<!-- Main Scripts -->" | safeHTML }} 
+{{ $contact := resources.Get "js/contact.js" | minify }}
+<script>
+    const recaptchaSiteKey = {{ .Site.Params.recaptchaSiteKey | jsonify | safeJS }};
+    const contactFormScriptURL = {{ .Site.Params.contactFormScriptURL | jsonify | safeJS }};
+</script>
+<script src="{{ $contact.RelPermalink }}"></script>
+{{ $hugrid := resources.Get "js/hugrid.custom.js" | minify }}
+<script src="{{ $hugrid.RelPermalink }}"></script>
+{{ $swipeboxSizing := resources.Get "js/swipebox-dynamic-sizing.js" | minify }}
+<script
+    src="{{ $swipeboxSizing.RelPermalink }}"
+    integrity="{{ $swipeboxSizing.Data.Integrity }}"
+    defer
+></script>
+{{ $countdown := resources.Get "js/countdown.js" | minify }}
+<script src="{{ $countdown.RelPermalink }}"></script>
+{{ $jsToggle := resources.Get "js/js-toggle.js" | minify }}
+<script src="{{ $jsToggle.RelPermalink }}"></script>
+{{ $scrolling := resources.Get "js/scrolling.js" | minify }}
+<script src="{{ $scrolling.RelPermalink }}"></script>
+{{ $youtube := resources.Get "js/youtube-video.js" | minify | fingerprint }}
+<script src="{{ $youtube.RelPermalink }}"></script>
+
+

@@ -1,0 +1,1028 @@
+/* =====================================================================
+   7. RESPONSIVE LAYOUTS AND BREAKPOINT OVERRIDES
+   ===================================================================== */
+
+/* Media queries for responsiveness */
+@media (max-width: 991px) {
+  .desktop-menu {
+    display: none;
+  }
+
+  .footer,
+  .footer-icons * {
+    display: block !important;
+  }
+ 
+  .footer-icons li {
+    margin: 0;
+  }
+  #contact {
+    display: none; /* Hide social on mobile bar to save space; shown in dropdown */
+  }
+
+  .hamburger-menu {
+    display: block;
+  }
+
+  .menu-container {
+    justify-content: space-between;
+    padding: 0 20px;
+  }
+
+  .desktop-menu-logo {
+    margin-left: 0;
+  }
+
+  .menu-icons .fa-2x {
+    font-size: 1.5em; /* Smaller icons on mobile */
+  }
+
+  /* Concert items stack vertically */
+  .concert-item {
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+    line-height: 0;
+  }
+
+  .concert-image {
+    width: 100%;
+    max-width: 100%;
+    line-height: 0;
+  }
+
+  .concert-info {
+    text-align: center;
+    padding: 0 0px;
+    line-height: 0;
+  }
+
+  /* About me adjustments */
+  .about-me-holder {
+    flex-direction: column;
+  }
+
+  .about-me-text {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .about-me-images-wrapper .col-auto {
+    flex: 0 0 45%;
+    max-width: 45%;
+  }
+
+  /* Header height adjustment for mobile */
+  .header {
+    height: 70vh;
+    min-height: 400px;
+  }
+
+  .introduction {
+    font-size: 40px;
+  }
+   .introduction-home {
+    font-size: 40px;
+  }
+
+  /* Blog/list adjustments */
+  .blog .posts .post {
+    text-align: center;
+  }
+
+  .post img {
+    width: 100%;
+  }
+
+
+}
+
+@media (min-width: 992px) {
+  .hamburger-menu,
+  .mobile-menu {
+    display: none !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .about-me-images-wrapper .col-auto {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .concert-info h2 {
+    font-size: 1.5rem;
+        padding: 0 0px;
+    line-height: 1.4;
+  }
+
+  .date-badge {
+    width: 80px;
+    height: 80px;
+  }
+
+  .date-badge .month {
+    font-size: 0.9rem;
+  }
+
+  .date-badge .day {
+    font-size: 1.8rem;
+  }
+}
+
+/* iPad-specific (portrait ~768px, landscape ~1024px) - fine-tuned stacking */
+@media (min-width: 768px) and (max-width: 1024px) {
+  /* Flex container: allow wrapping so items go to next row */
+  div[style*="display: flex; gap: 20px; justify-content: center;"] {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 20px !important;
+  }
+  .head-container-home,
+  .head-holder-home,
+  .introduction-home {             /* or whatever parent wraps your title + animated text */
+    padding-top: 250px !important;                /* exactly your menu height */
+    /* or margin-top: 70px; if padding breaks layout */
+  }
+
+  .head-container,
+  .head-holder,
+  .introduction-wrapper {             /* or whatever parent wraps your title + animated text */
+    padding-top: 0px;                /* exactly your menu height */
+    /* or margin-top: 70px; if padding breaks layout */
+  }
+
+
+  /* Each card wrapper: take ~50% width for 2-column layout */
+  div[style*="flex: 1;"] {
+    flex: none !important;
+    width: calc(50% - 20px) !important; /* subtract gap to avoid overflow */
+    max-width: 350px !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 20px; /* vertical spacing for 2nd row */
+  }
+
+  /* Images inside cards: scale to fit new width */
+  div[style*="flex: 1;"] img {
+    width: 90% !important;
+    max-width: 320px !important;
+    height: auto !important;
+    margin: 0 auto 1rem !important;
+  }
+
+div[style*="height: 100px"] {
+  height: 50px !important;
+}
+
+img[style*="width: 36%"] {
+  width: 35% !important;
+}
+
+
+  .concert-image {
+    width: 45%;
+  }
+
+    .date-badge {
+    width: 125px;
+    height: 125px;
+  }
+
+  .about-me-images-wrapper .col-auto {
+    flex: 0 0 33.33%;
+    max-width: 33.33%;
+  }
+  
+    /* Make album images larger, centered, no float */
+  .album-image{
+    display: block !important;
+    width: 100% !important;          /* much bigger – adjust to 70-90% taste */
+    max-width: 388px !important;    /* cap so not huge on tablets */
+    margin: 0px 1rem 0rem 0rem !important;  /* centered + good spacing */
+    border-radius: 12px;             /* optional – nicer look */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25); /* optional depth */
+  }
+  
+    .rep-image1{
+    display: block !important;
+    width: 100% !important;          /* much bigger – adjust to 70-90% taste */
+    max-width: 388px !important;    /* cap so not huge on tablets */
+    margin: 0px 1rem 0rem 0rem !important;  /* centered + good spacing */
+    border-radius: 12px;             /* optional – nicer look */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25); /* optional depth */
+  }
+
+      .rep-image2{
+    display: block !important;
+    width: 100% !important;          /* much bigger – adjust to 70-90% taste */
+    max-width: 388px !important;    /* cap so not huge on tablets */
+    margin: 0px 1rem 0rem 0rem !important;  /* centered + good spacing */
+    border-radius: 12px;             /* optional – nicer look */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25); /* optional depth */
+  }
+
+  div[style*="margin-left: 40%"] {
+    margin-left: 0% !important;
+  }
+
+  /* Form container: more breathing room on sides/top */
+  .contact-form,
+  .under-menu .contact-form {
+    padding: 0 0% 2rem !important;       /* generous side padding */
+    max-width: 56% !important;
+  }
+
+  /* Name fields: stack vertically on small screens for better usability */
+  .name-group .name-fields {
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .name-fields input {
+    width: 100% !important;
+  }
+
+  /* Labels & inputs: bigger touch targets */
+  label {
+    font-size: 1.1rem !important;
+    margin-bottom: 0.6rem !important;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  textarea,
+  input[type="file"] {
+    font-size: 1.05rem !important;
+    padding: 0.9rem 1.1rem !important;
+    border-radius: 6px !important;
+  }
+
+  textarea {
+    min-height: 140px !important;        /* easier to type on mobile */
+    max-width: 100% !important;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1024px) {
+  .about-me-text {
+    flex: 0 0 auto;
+    max-width: 95%;               /* or 520px, adjust to taste */
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+  .AI-policy {
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.5em;
+}
+
+  .about-me-holder {
+    gap: 40px;                    /* better spacing between text & images */
+  }
+}
+
+@media (max-width: 991px) {
+  .about-me-text {
+    margin-bottom: 40px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+}
+
+/* Make sure the menu bar is flex and items are spaced correctly */
+.menu-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;   /* burger left – logo center – icons right */
+  padding: 0 1rem;                   /* nice breathing room on very narrow phones */
+}
+
+@media (max-width: 991px) {
+  .hamburger-menu {
+    margin-right: 1.2rem;
+  }
+  .social-group {
+    gap: 1.2rem;
+  }
+  .menu-container {
+    padding: 0 1.3rem;
+  }
+}
+/* Make sure the menu bar is flex and items are spaced correctly */
+.menu-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;   /* burger left – logo center – icons right */
+  padding: 0 1rem;                   /* nice breathing room on very narrow phones */
+}
+
+/* Show burger + icons on mobile, hide desktop menu */
+@media (max-width: 991px) {
+  .hamburger-menu {
+    display: block;
+  }
+
+    div[style*="height: 127px"] {
+    height: 0px !important;
+    margin-top: -100px;
+  }
+    div[style*="height: 126px"] {
+    height: 0px !important;
+    margin-top: -225px;
+  }
+     div[style*="height: 128px"] {
+    height: 0px !important;
+    margin-top: -150px;
+  }
+
+  .desktop-menu,
+  .desktop-menu-logo + .menu-icons {   /* hide the old icons that were in #contact */
+    display: none !important;
+  }
+
+  /* The icons we added directly in .menu-container stay visible */
+  .menu-container .menu-icons {
+    display: flex !important;
+  }
+
+  /* Slightly smaller icons on mobile if you want (optional) */
+  .menu-icons .fa-2x {
+    font-size: 2rem;
+  }
+}
+
+/* Desktop: hide burger */
+@media (min-width: 992px) {
+  .hamburger-menu,
+  .mobile-menu {
+    display: none !important;
+  }
+
+  
+}
+
+
+
+
+/* Mobile – make noticeably smaller */
+@media (max-width: 991px) {
+.menu-container {
+  background-color: rgba(0, 0, 0, 0.5); /* White with 70% opacity */
+}
+
+
+
+  .header_biography,
+  .header_concerts,
+  .header_compositions,
+  .header_gallery,
+  .header_photography,
+  .header_videos,
+  .header_press,
+  .header_repertoire,
+  .header_collaborations,
+  .header_contact {
+    height: 45vh;        /* ← was 60vh — try 35–50vh depending on how small you want */
+    min-height: 340px;   /* or 280–350px – prevents it from becoming tiny on small phones */
+  }
+
+  .introduction {
+    font-size: 2.5rem;   /* optional: slightly smaller title to match reduced space */
+  }
+
+  .introduction-home {
+    font-size: 2.5rem;   /* optional: slightly smaller title to match reduced space */
+  }
+    .animated-text {
+    font-size: 1.5rem;   /* optional: slightly smaller title to match reduced space */
+    position: absolute;
+    left: -2.5%;
+  }
+}
+@media (max-width: 991px) {
+
+  .hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+
+  .hero-image img {
+    object-fit: cover;
+    object-position: center 30%;   /* bias toward upper part if face/instrument is higher */
+    width: 100%;
+    height: 95%;
+  }
+
+  .row.content {
+    height: 100%;
+  }
+
+  .about-me-holder-home.row {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }  
+
+  .head-container,
+  .head-container-home {
+    display: flex;             /* better than table for mobile centering */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 15px;
+  }
+
+  .head-holder,
+  .head-holder-home {
+    width: 100%;
+  }
+
+  .introduction {
+    font-size: 2.6rem;         /* was 40px ≈2.5rem; slightly larger feels premium */
+    line-height: 1.12;
+    max-width: 90%;
+    position: absolute;
+    padding-left: 150%;
+    font-weight: 700;          /* bolder on mobile for impact */
+    text-shadow: 0 2px 8px rgba(0,0,0,0.7); /* better readability over image */
+  }
+
+    .introduction-home {
+    font-size: 2.6rem;         /* was 40px ≈2.5rem; slightly larger feels premium */
+    line-height: 1.12;
+    max-width: 90%;
+    padding-right: 12.5%;
+    font-weight: 700;          /* bolder on mobile for impact */
+    text-shadow: 0 2px 8px rgba(0,0,0,0.7); /* better readability over image */
+  }
+
+  /* Optional: subtle overlay for better text contrast on mobile */
+  .header_biography::after,
+  .header_concerts::after,
+  .header_compositions::after,
+  .header_gallery::after,
+  .header_photography::after,
+  .header_videos::after,
+  .header_press::after,
+  .header_repertoire::after::after,
+  .header_collaborations::after,
+  .header_contact::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.38); /* light dark overlay – adjust 0.32–0.45 */
+    z-index: 2;
+    pointer-events: none;
+  }
+}
+
+/* ────────────────────────────────────────────────
+   Mobile optimizations for Compositions page
+   (only affects screens < 992px – desktop unchanged)
+───────────────────────────────────────────────── */
+
+@media (max-width: 991px) {
+
+    div[style*="height: 25px"]{
+    height: 0px !important;   /* small breathing room only */
+  }
+  div[style*="margin-top: 100px"]{
+    margin-top: 50px !important;   /* small breathing room only */
+  }
+
+  div[style*="height: 400px"]{
+    height: 400px !important;   /* small breathing room only */
+  }
+
+    div[style*="margin-right: 35px;"]{
+    margin-right: 10px !important;   /* small breathing room only */
+  }
+  div[style*="margin-top: 0%"] {
+  margin-top: -12.5% !important;
+}
+  div[style*="text-align: justify"] {
+  text-align: justify !important;
+}
+  .mobile-align-center {
+  text-align: center !important;
+}
+
+h5[style*="margin-right: 50%"] {
+ margin-right: 0% !important;
+}
+
+
+  /* Make album images larger, centered, no float */
+  .album-image {
+    float: none;
+    display: block;
+    margin-right: 0;
+    width: 100%;
+    border-radius: 30px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  }
+
+    .rep-image1 {
+    float: none;
+    display: block;
+    margin-right: 0;
+    width: 95%;
+    border-radius: 30px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  }
+
+    .rep-image2 {
+    float: none;
+    display: block;
+    margin-right: 0;
+    width: 95%;
+    border-radius: 30px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  }
+
+  div[style*="margin-left: 40%"] {
+    margin-left: 0% !important;
+  }
+
+  /* Improve section spacing & readability */
+  h1, h2, h3, h4 {
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 2.2rem;           /* bigger impact on mobile */
+  }
+
+  h2 {
+    font-size: 1.7rem;
+  }
+
+  /* Buttons – make them full-width or centered for easier taps */
+  .btn-spotify,
+  .btn-youtube {
+    display: inline-block !important;
+    width: 95%;
+    min-width: 180px;
+    margin: 0.8rem 0rem !important;
+    padding: 0.9rem 1.4rem !important;
+    font-size: 1.05rem !important;
+  }
+
+  /* Center the whole composition block if needed */
+  .body, main, .under-menu {
+    padding: 1rem 5% !important;   /* more side breathing room */
+  }
+
+  p {
+    font-size: 1.05rem;
+    line-height: 1.65;
+  }
+
+  /* If buttons are shortcode-generated and stacked poorly, force stack + center */
+  [class*="btn-"] + [class*="btn-"] {
+    margin-top: 0.6rem;
+  }
+}
+@media (max-width: 991px) {
+  .head-container-home,
+  .head-holder-home,
+  .introduction-home {             /* or whatever parent wraps your title + animated text */
+    padding-top: 125px !important;                /* exactly your menu height */
+    /* or margin-top: 70px; if padding breaks layout */
+  }
+
+  .head-container,
+  .head-holder,
+  .introduction-wrapper {             /* or whatever parent wraps your title + animated text */
+    padding-top: 0px;                /* exactly your menu height */
+    /* or margin-top: 70px; if padding breaks layout */
+  }
+
+
+  h5[style*="margin-left: -5%"] {
+    margin-left: 5% !important;
+  }
+    form[style*="margin-left: -5%"] {
+    margin-left: 0% !important;
+  }
+  div[style*="height: 0px"] {
+    height: 0px !important;
+    margin-top: -175px;
+  }
+  /* Remove huge spacer */
+  div[style*="height: 100px"] {
+    height: 40px !important;     /* small breathing room between rows */
+  }
+}
+/* ────────────────────────────────────────────────
+   Mobile fixes for Collaborations page
+   (desktop unchanged – only applies ≤991px)
+───────────────────────────────────────────────── */
+
+@media (max-width: 991px) {
+  /* Make flex containers stack vertically, full-width */
+  div[style*="display: flex; gap: 20px; justify-content: center;"] {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 2.5rem !important;      /* nice vertical spacing between cards */
+    padding: 0 10px;
+  }
+
+  /* Each card wrapper: center content, no flex:1 needed */
+  div[style*="flex: 1;"] {
+    flex: none !important;
+    width: 100% !important;
+    max-width: 380px;            /* cap width so images don't get too big */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Images: responsive size, centered, no weird margins */
+  a[href] img[style*="width: 350px"],
+  img[style*="width: 350px"],
+  img[style*="margin-left: 127.5px"],
+  img[style*="margin-left: 128px"] {
+    width: 90% !important;             /* fills most of small screens */
+    max-width: 320px !important;       /* looks good on tablets too */
+    height: auto !important;
+    margin: 0 auto 1rem !important;    /* centered + space below for button */
+    display: block !important;
+    border-radius: 8px;                /* optional: softer look */
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15); /* optional depth */
+  }
+
+  
+
+  /* Buttons: make them prominent and centered */
+  .btn-collaborations {
+    display: inline-block !important;
+    width: auto;
+    min-width: 220px;
+    margin: 0.5rem 0 1.5rem !important;
+    padding: 0.9rem 1.6rem !important;
+    font-size: 1.05rem !important;
+    text-align: center;
+  }
+
+  /* Extra breathing room around whole section */
+  .under-menu,
+  main,
+  .body,
+  .post-container {
+    padding-left: 5% !important;
+    padding-right: 5% !important;
+    padding-bottom: 3rem !important;
+  }
+}
+
+/* ────────────────────────────────────────────────
+   Mobile improvements for Repertoire page
+   (desktop unchanged – only ≤991px)
+───────────────────────────────────────────────── */
+
+@media (max-width: 991px) {
+
+  /* Kill excessive spacers – too much empty space on phones */
+  div[style*="height: 10px"],
+  div[style*="height: 50px"] {
+    height: 1.2rem !important;     /* modest breathing room */
+    margin: 0 !important;
+  }
+
+  /* Images: make them large, centered, no float */
+  img[style*="float: left"],
+  img[style*="float: right"],
+  img[style*="width: 27%"],
+  img[style*="width: 36%"],
+  img[style*="margin-right: 20px"],
+  img[style*="margin-left: 20px"] {
+    float: none !important;
+    display: block !important;
+    width: 88% !important;              /* fills screen nicely */
+    max-width: 380px !important;        /* prevents huge on larger phones/tablets */
+    margin: 1.8rem auto 1.4rem !important;  /* centered + good vertical spacing */
+    border-radius: 10px;                /* softer, modern look */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.18); /* subtle depth */
+  }
+
+  /* Headings: better mobile scale & centering */
+  h2, h3 {
+    text-align: center !important;
+    margin: 2.2rem 0 1.2rem !important;
+    font-size: 1.65rem !important;     /* was probably too small on mobile */
+  }
+
+  h2 {
+    font-size: 1.9rem !important;
+  }
+
+  /* List items: improve readability */
+  ul, ol {
+    padding-left: 1.4rem;
+    margin: 1rem 0 2rem;
+  }
+
+  li {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 0.9rem;
+  }
+
+  /* Bold text in lists (e.g. **can also be performed…**) */
+  strong {
+    font-weight: 700;
+    color: inherit;
+  }
+
+  /* Overall content container breathing room */
+  .under-menu,
+  .post-container,
+  .body,
+  main {
+    padding: 1.5rem 6% 3rem !important;   /* more side padding on small screens */
+  }
+
+  p {
+    font-size: 1.05rem;
+    line-height: 1.68;
+  }
+}
+
+
+
+
+/* ────────────────────────────────────────────────
+   Mobile fixes for Contact page
+   (desktop untouched – only applies ≤991px)
+───────────────────────────────────────────────── */
+
+@media (max-width: 991px) {
+    .date-badge {
+    width: 100px;
+    height: 100px;
+  }
+
+  .hide-on-mobile {
+    display: none !important; /* override inline styles */
+  }
+
+  /* Image: center it, make full-width-ish, remove float & negative margin */
+  img[style*="float: right"],
+  img[style*="width: 40.8%"],
+  img[style*="margin-right: -50px"] {
+    float: none !important;
+    display: block !important;
+    width: 90% !important;               /* prominent but not overflowing */
+    max-width: 380px !important;         /* cap for larger phones/tablets */
+    margin: 1.5rem auto 2rem !important; /* centered + good space below */
+    border-radius: 10px;                 /* optional: nicer */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.18); /* optional depth */
+  }
+
+  /* Form container: more breathing room on sides/top */
+  .contact-form,
+  .under-menu .contact-form {
+    padding: 0 5% 2rem !important;       /* generous side padding */
+    max-width: 100% !important;
+  }
+
+  /* Name fields: stack vertically on small screens for better usability */
+  .name-group .name-fields {
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+
+  .name-fields input {
+    width: 100% !important;
+  }
+
+  /* Labels & inputs: bigger touch targets */
+  label {
+    font-size: 1.1rem !important;
+    margin-bottom: 0.6rem !important;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  textarea,
+  input[type="file"] {
+    font-size: 1.05rem !important;
+    padding: 0.9rem 1.1rem !important;
+    border-radius: 6px !important;
+  }
+
+  textarea {
+    min-height: 140px !important;        /* easier to type on mobile */
+  }
+
+  /* Button: full-width or large for easy tapping */
+  .btn {
+    display: block !important;
+    width: 100% !important;
+    max-width: 320px !important;
+    margin: 1.5rem auto 1rem !important;
+    padding: 1rem 1.5rem !important;
+    font-size: 1.15rem !important;
+    border-radius: 6px !important;
+  }
+
+  /* Status message & small text */
+  #status,
+  .file-upload small,
+  .required {
+    font-size: 1rem !important;
+  }
+
+  /* Headings & intro text */
+
+  p {
+    font-size: 1.05rem !important;
+    line-height: 1.65 !important;
+  }
+  
+}
+
+@media (max-width: 991px) {
+  /* Hide the specific contact page hero image on mobile */
+  img[style*="float: right"][style*="width: 40.8%"][style*="margin-right: -50px"] {
+    display: none !important;
+  }
+  .AI-policy {
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.55em;
+}
+}
+
+@media (max-width: 768px) {
+
+    .pswp__caption__center {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        box-sizing: border-box;
+    }
+
+}
+
+/* =====================================================================
+   8. ANNOUNCEMENTS, COUNTDOWNS AND RESPONSIVE MENU DETAILS
+   ===================================================================== */
+
+@media (max-width: 768px) {
+.menu-icons {
+  margin-top: 15px;
+}
+
+    .pswp__caption {
+      padding-top: 3rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .pswp__caption__center {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+.AI-policy {
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.55em;
+}
+}
+.announcement-section {
+    padding: 15px 0px;
+}
+
+.announcement-heading {
+    text-align: center;
+    margin-bottom: 0;
+    font-weight: 800;
+}
+
+/* GRID: up to 3 columns */
+.announcement-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 95%;
+    margin: 0 auto;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 460px));
+    justify-content: center;
+    justify-items: center;
+}
+
+/* CARD: compact style */
+.announcement-card {
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    width: 100%;
+}
+
+/* image compact */
+.announcement-image {
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+/* typography compact */
+.announcement-title {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.announcement-message {
+    font-size: 0.95rem;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.announcement-message-compositions {
+    font-size: 0.95rem;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+/* countdown smaller */
+.countdown {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+    .announcement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .AI-policy {
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.55em;
+}
+}
+
+@media (max-width: 600px) {
+  .AI-policy {
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.45em;
+}
+
+    .announcement-grid {
+        margin-top: -20px;
+        grid-template-columns: 1fr;
+        gap: -40px; /* reduces space between cards */
+    }
+
+    .announcement-card {
+        padding: 12px 10px;
+    }
+
+    .announcement-title {
+        margin-bottom: 6px;
+    }
+
+    .announcement-image {
+        margin-bottom: 8px;
+    }
+
+    .announcement-message {
+        margin-bottom: 0px;
+    }
+    .announcement-message-compositions {
+        margin-bottom: 0px;
+    }
+
+    .countdown {
+        margin-bottom: 0px;
+    }
+}

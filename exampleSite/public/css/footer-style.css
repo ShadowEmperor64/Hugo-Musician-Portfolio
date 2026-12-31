@@ -1,0 +1,94 @@
+/* =====================================================================
+   5. FOOTER AND SHARED FOOTER ELEMENTS
+   ===================================================================== */
+
+.footer {
+  padding-top: 50px;
+  padding-bottom: 70px;
+  position: relative;
+  z-index: 2;
+}
+
+.footer hr {
+  border: 1px solid #fff;
+  margin-bottom: 5px;
+}
+
+.footer-icons {
+  display: inline-flex;
+  flex-wrap: wrap;
+  width: 275px;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.footer-icons div {
+  display: inline-block;
+}
+
+.footer-icons a,
+.to-top a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 17px;
+
+}
+
+.footer-icons .fa,
+.to-top .fa {
+  transition: all 0.3s;
+  background: #fff;
+  padding: 7px;
+}
+
+.footer-icons .fa:hover {
+  transform: translateY(5px);
+}
+
+.no-js .to-top {
+  position: fixed;
+  right: 15px;
+  bottom: 20px;
+}
+
+.to-top:hover {
+  transform: translateY(-5px);
+}
+
+.credit {
+  position: absolute;
+  bottom: 35px;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+.AI-policy {
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.7em;
+}
+
+/*--------------------------------
+  Start Header
+----------------------------------*/
+
+
+.hero-image {
+  height: 100%;
+  overflow: hidden;
+}
+
+.hero-image img {
+  object-fit: cover;
+  min-height: 100%;
+  width: 100%;
+}
+
+.footer-icon:hover {
+  color: #818aa3;
+}

@@ -1,0 +1,20 @@
+body.dark-mode, 
+body.dark-mode main * {
+    background: rgb(35, 35, 35);
+    color: #f5f5f5;
+    transition: color 0.5s ease;
+    
+}
+body.dark-mode .about-image-text {
+  color: #f0f0f0;  /* light text for dark background */
+  transition: color 0.3s ease;
+}
+.site-footer .footer-icon {
+  color: rgb(15, 15, 15);          /* light mode default */
+  transition: color 0.3s ease;
+}
+
+body.dark-mode .site-footer .footer-icon {
+  color: rgb(240, 240, 240);          /* dark mode override */
+  transition: color 0.3s ease;
+}

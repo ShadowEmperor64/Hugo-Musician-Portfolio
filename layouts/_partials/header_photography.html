@@ -1,0 +1,21 @@
+<section class="header_photography" id="header">
+{{ with hugo.Data.content.hero }}
+  <div class="hero-image">
+      <img src="/images/header_photography.webp" alt="background" loading="eager">
+  </div>
+  <div class="container">
+    <div class="row content">
+      <div
+        class="head-container"
+      >
+        <div class="head-holder">
+          <h1 class="introduction">{{ $.Title | markdownify | emojify }}</h1>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="/shortcode-gallery/jquery-3.7.1.min.js"></script>
+  {{ end }}
+</section>
+
+

@@ -1,0 +1,136 @@
+/* ============================================================
+   BARS = HARD VISUAL BLOCKERS
+============================================================ */
+#swipebox-top-bar,
+#swipebox-bottom-bar {
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: block !important;
+    transition: none !important;
+    background-color: #0d0d0d !important;   /* solid – nothing can show through */
+    z-index: 10000 !important;              /* above every image */
+}
+
+/* Force bars into place – no translate hiding */
+#swipebox-top-bar {
+    transform: none !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+}
+
+#swipebox-bottom-bar {
+    transform: none !important;
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding-bottom: 50px !important;   /* room for the arrow strip */
+    padding-top: 5px !important;
+}
+
+/* Arrows + close always visible */
+#swipebox-arrows,
+#swipebox-close {
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: block !important;
+}
+
+#swipebox-arrows {
+    width: 100% !important;
+    max-width: none !important;
+}
+
+#swipebox-close {
+    right: 0 !important;
+    z-index: 10001 !important;
+}
+
+/* Touch shadows off */
+.swipebox-touch #swipebox-container:before,
+.swipebox-touch #swipebox-container:after {
+    display: none !important;
+}
+
+/* Title / description (unchanged) */
+#swipebox-title {
+    font-size: 1.5em !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+    white-space: normal !important;
+}
+
+#swipebox-description {
+    font-size: 1.3em !important;
+    line-height: 1.4 !important;
+    padding: 15px 70px 15px 15px !important;
+    margin-top: 2.5px !important;
+    margin-bottom: 15px !important;   /* ← add this */
+    white-space: normal !important;
+}
+
+/* iPad */
+@media (min-width: 768px) and (max-width: 1024px) {
+    #swipebox-bottom-bar {
+        transform: none !important;
+        bottom: 0 !important;
+        height: auto !important;
+        min-height: 70px !important;
+        padding-bottom: env(safe-area-inset-bottom, 10px) !important;
+    }
+}
+
+/* Mobile */
+@media only screen and (max-width: 767px) {
+    #swipebox-description {
+        font-size: 1em !important;
+        line-height: 1.4 !important;
+        padding: 15px 0 15px 15px !important;
+        margin-top: 2.5px !important;
+        white-space: normal !important;
+    }
+    #swipebox-top-bar {
+        padding-top: 20px !important;
+        height: auto !important;
+        min-height: 70px !important;
+        line-height: 1.4 !important;
+    }
+    #swipebox-bottom-bar {
+        transform: none !important;
+        bottom: 0 !important;
+        height: auto !important;
+        min-height: 70px !important;
+        padding-bottom: env(safe-area-inset-bottom, 10px) !important;
+    }
+    #swipebox-title {
+        padding: 45px 15px 15px 15px !important;
+        margin: 0 !important;
+        font-size: 1.1em !important;
+        text-align: center !important;
+        white-space: normal !important;
+    }
+    #swipebox-close {
+        top: 10px !important;
+        right: 10px !important;
+        width: 50px !important;
+        height: 50px !important;
+        background-position: center !important;
+        z-index: 10001 !important;
+    }
+    @supports (padding-top: env(safe-area-inset-top)) {
+        #swipebox-top-bar {
+            padding-top: calc(10px + env(safe-area-inset-top)) !important;
+        }
+        #swipebox-close {
+            top: calc(10px + env(safe-area-inset-top)) !important;
+        }
+    }
+}

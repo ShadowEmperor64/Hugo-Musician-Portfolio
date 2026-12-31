@@ -1,0 +1,139 @@
+/* =====================================================================
+   9. PAGE-SPECIFIC LAYOUTS, MEDIA EMBEDS AND ABOUT-ME IMAGE GRID
+   ===================================================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.album-image,
+.concert-item {
+    scroll-margin-top: 100px;
+}
+
+.hero-about-spacer {
+    height: 72.5px; /* adjust to match your old <br><br><br> spacing */
+}
+
+.youtube-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+.youtube-wrapper iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+.youtube-video {
+    display: none;
+}
+
+.youtube-video[style*="display: block"] {
+    margin-bottom: 5rem;
+}
+
+/* About Me image grid */
+.about-me-images-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.about-me-image-item {
+    box-sizing: border-box;
+    width: 33.333333%;
+    text-align: center;
+    margin-bottom: 3rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Ensure images and their text share the same centre */
+.about-me-image-item img,
+.about-me-image-item .about-image-text {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-me-image-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+/* Phone layout */
+@media (max-width: 575.98px) {
+    .about-me-image-item {
+        width: 50%;
+    }
+
+    .about-me-image-item.about-image-last {
+        margin-left: 25%;
+        margin-right: 25%;
+    }
+}
+
+/* Phone image alignment */
+@media (max-width: 575.98px) {
+
+    .about-me-image-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-me-image-link {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    /* Fixed and identical icon dimensions */
+    .about-me-image-item img {
+        width: 150px !important;
+        height: 150px !important;
+        max-width: 150px !important;
+        object-fit: contain;
+        display: block;
+        margin: 0 auto;
+        flex-shrink: 0;
+    }
+
+    /* Independent caption sizing */
+    .about-me-image-text {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+}
+
+
+.desktop-menu .menu-item a {
+    font-size: clamp(13px, 1.15vw, 26px);
+    white-space: nowrap;
+}
+.desktop-menu {
+    gap: clamp(13px, 0.8vw, 26px);
+}
+
+@media (max-width: 767px) {
+    .desktop-menu {
+        display: none;
+    }
+
+    .hamburger-menu {
+        display: block;
+    }
+}

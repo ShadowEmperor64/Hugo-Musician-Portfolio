@@ -1,0 +1,80 @@
+{{ define "main" }}
+  {{- partial "menu.html" . -}}
+  {{- partial "header.html" . -}}
+  {{- partial "announcement.html" . -}}
+
+  <!-- =============================
+       Start About Me
+    =============================== -->
+
+  <section class="about-me" id="about">
+    <div class="container-home">
+      {{ if hugo.Data.content.about.enable }}
+      {{ with hugo.Data.content.about }}
+      <div class="row justify-content-center about-me-holder-home">
+
+        <!-- Text block – keep original structure, add responsive text alignment -->
+        <div class="about-me-text d-flex align-self-center">
+          <div class="text-holder-home text-center text-lg-start">
+            <h1>{{ .title | safeHTML }}</h1>
+            <!-- Images wrapper – keep original, improve image grid responsiveness -->
+        {{ if .images }}
+          {{ $images := .images }}
+          <div class="about-me-images-wrapper">
+            <div class="about-me-images-grid">
+
+              {{ range $index, $img := $images }}
+                <div class="about-me-image-item
+                  {{ if and (eq (mod (len $images) 3) 1) (eq $index (sub (len $images) 1)) }}
+                    about-image-last
+                  {{ end }}">
+
+                  {{ if $img.link }}
+                    <a href="{{ $img.link | relURL }}" class="about-image-link">
+                      <img src="{{ $img.src | relURL }}" alt="{{ $img.text }}" class="img-fluid" />
+                      {{ if $img.text }}
+                        <div class="about-image-text">{{ $img.text }}</div>
+                      {{ end }}
+                    </a>
+                  {{ else }}
+                    <img src="{{ $img.src | relURL }}" alt="{{ $img.text }}" class="img-fluid" />
+                    {{ if $img.text }}
+                      <div class="about-image-text">{{ $img.text }}</div>
+                    {{ end }}
+                  {{ end }}
+
+                </div>
+              {{ end }}
+
+            </div>
+          </div>
+        {{ end }}
+            <p style="margin-left: 20px; margin-right: 20px;">{{ .content | markdownify | emojify }}</p>
+            {{ if .button.enable }}
+            {{ with .button }}
+            <a
+              href="{{ .link | relURL }}"
+              target="_blank"
+              rel="noreferrer"
+              class="button download-cv"
+            >
+              {{ .label }} <i class="fa fa-download"></i>
+            </a>
+            {{ end }}
+            {{ end }}
+          </div>
+        </div>
+
+        
+
+      </div>
+      {{ end }}
+      {{ end }}
+    </div>
+  </section>
+  <!-- =============================
+      End About Me
+    =============================== -->
+
+  {{- partial "footer.html" . -}}
+{{ end }}

@@ -1,0 +1,57 @@
+/* Root-level preview controls for hugo-shortcode-gallery. */
+.gallery-preview-filter-wrapper {
+  width: 100%;
+}
+
+.gallery-preview-filters {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 14px;
+}
+
+.gallery-preview-filter-field {
+  display: flex;
+  flex: 1 1 220px;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+  font-size: 0.9rem;
+}
+
+.gallery-preview-filter-field span {
+  font-weight: 600;
+}
+
+.gallery-preview-filter-field select {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 34px 8px 11px;
+  border: 1px solid currentColor;
+  border-radius: 5px;
+  background-color: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.gallery-preview-filter-field select option {
+  background: Canvas;
+  color: CanvasText;
+}
+
+.gallery-preview-filter-pending {
+  visibility: hidden;
+}
+
+@media (max-width: 520px) {
+  .gallery-preview-filters {
+    gap: 9px;
+  }
+
+  .gallery-preview-filter-field {
+    flex-basis: 100%;
+  }
+}

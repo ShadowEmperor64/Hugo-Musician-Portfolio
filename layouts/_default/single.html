@@ -1,0 +1,11 @@
+{{ define "main" }} {{- partial "menu.html" . -}}
+  {{ partial "menu" . }}
+  <div class="under-menu col-lg-90 col-md-10 col-12 mx-auto post-container">
+    <div class="body">
+      <p></p>
+      {{ .Content }}
+    </div>
+  </div>
+  {{ partial "footer" . }}
+{{ end }}
+

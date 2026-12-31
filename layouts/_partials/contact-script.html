@@ -1,0 +1,4 @@
+{{ if .Params.load_contact_js | default false }}
+  {{ $js := resources.Get "js/contact.js" | minify | fingerprint }}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{ end }}

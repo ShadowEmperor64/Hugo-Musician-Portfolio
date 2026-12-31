@@ -1,0 +1,74 @@
+{{ $futureEvents := slice }}
+
+{{ range hugo.Data.content.announcements }}
+  {{ $eventTime := time .eventDate }}
+
+  {{ if gt $eventTime now }}
+    {{ $futureEvents = $futureEvents | append . }}
+  {{ end }}
+{{ end }}
+
+{{ if eq (len $futureEvents) 0 }}
+  <div class="hero-about-spacer"></div>
+{{ end }}
+
+{{ if gt (len $futureEvents) 0 }}
+
+  {{ $sorted := sort $futureEvents "eventDate" }}
+  {{ $top := first 3 $sorted }}
+
+<section class="announcement-section">
+
+  <h1 class="announcement-heading">Announcements</h1>
+
+  <div class="announcement-grid">
+
+    {{ range $top }}
+    <div class="announcement-card">
+
+  <!-- TITLE (above image, centred, split italic) -->
+  <h2 class="announcement-title">
+
+    {{ $parts := split .title "|" }}
+
+    {{ if gt (len $parts) 1 }}
+      <em>{{ index $parts 0 }}</em>{{ index $parts 1 }}
+    {{ else }}
+      {{ .title }}
+    {{ end }}
+
+  </h2>
+
+  <!-- IMAGE -->
+  {{ if .image }}
+  <img
+    src="{{ .image | relURL }}"
+    alt="{{ .title }}"
+    class="announcement-image">
+  {{ end }}
+
+  <!-- MESSAGE -->
+  <div class="announcement-message">
+    {{ .message }}
+  </div>
+
+  <!-- COUNTDOWN -->
+  <div class="countdown"
+       data-date="{{ .eventDate }}">
+  </div>
+
+  <!-- BUTTON -->
+  {{ if .buttonURL }}
+  <a href="{{ .buttonURL | relURL }}"
+     class="btn">
+    {{ .buttonText }}
+  </a>
+  {{ end }}
+
+</div>
+    {{ end }}
+
+  </div>
+</section>
+
+{{ end }}

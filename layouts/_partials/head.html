@@ -1,0 +1,123 @@
+
+<head>
+  <meta charset="utf-8" />
+  <title>{{ .Title }}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta property="og:image" content="{{ .Site.Params.default_image }}"/>
+  <meta property="og:title" content="{{ .Title }}"/>
+  <meta
+    name="description"
+    content="{{ .Site.Params.description | htmlEscape }}"
+/>
+  <meta name="Keywords" content="{{ delimit (.Keywords | default .Keywords) ", " }}"
+  />
+  
+  {{ with .Site.Params.author }}
+    <meta name="author" content="{{ . }}" />
+  {{ end }}
+
+  {{ "<!-- plugins -->" | safeHTML }}
+  {{ range .Site.Params.plugins.css }}
+    <link rel="stylesheet" href="{{ .link | relURL }}" />
+  {{ end }}
+  {{ "<!-- Main Stylesheet -->" | safeHTML }}
+
+  {{ $globalStyle := resources.Get "css/global-style.css" }}
+  <link rel="stylesheet" href="{{ $globalStyle.RelPermalink }}" media="screen" />
+  {{ $customGallery := resources.Get "css/custom-gallery.css" }}
+<link rel="stylesheet" href="{{ $customGallery.RelPermalink }}" media="screen" />
+  {{ $galleryFilters := resources.Get "css/gallery-filters.css" }}
+<link rel="stylesheet" href="{{ $galleryFilters.RelPermalink }}" media="screen" />
+  {{ $swipeboxOverrides := resources.Get "css/swipebox-overrides.css" }}
+<link rel="stylesheet" href="{{ $swipeboxOverrides.RelPermalink }}" media="screen" />
+  {{ $jsToggle := resources.Get "css/js-toggle.css" }}
+<link rel="stylesheet" href="{{ $jsToggle.RelPermalink }}" media="screen" />
+  {{ $collaborationGrid := resources.Get "css/collaboration-grid.css" }}
+<link rel="stylesheet" href="{{ $collaborationGrid.RelPermalink }}" media="screen" />
+  {{ $darkToggle := resources.Get "css/dark-toggle.css" }}
+<link rel="stylesheet" href="{{ $darkToggle.RelPermalink }}" media="screen" />
+  {{ $preloaderStyling := resources.Get "css/preloader-styling.css" }}
+<link rel="stylesheet" href="{{ $preloaderStyling.RelPermalink }}" media="screen" />
+  {{ $headerStyle := resources.Get "css/header-style.css" }}
+<link rel="stylesheet" href="{{ $headerStyle.RelPermalink }}" media="screen" />
+  {{ $menuStyle := resources.Get "css/menu-style.css" }}
+<link rel="stylesheet" href="{{ $menuStyle.RelPermalink }}" media="screen" />
+  {{ $footerStyle := resources.Get "css/footer-style.css" }}
+<link rel="stylesheet" href="{{ $footerStyle.RelPermalink }}" media="screen" />
+  {{ $mobileNavigation := resources.Get "css/mobile-navigation.css" }}
+<link rel="stylesheet" href="{{ $mobileNavigation.RelPermalink }}" media="screen" />
+  {{ $responsiveLayouts := resources.Get "css/responsive-layouts.css" }}
+<link rel="stylesheet" href="{{ $responsiveLayouts.RelPermalink }}" media="screen" />
+  {{ $pageLayouts := resources.Get "css/page-layouts.css" }}
+<link rel="stylesheet" href="{{ $pageLayouts.RelPermalink }}" media="screen" />
+
+
+  {{ "<!--Favicon-->" | safeHTML }}
+
+  {{ if isset .Site.Params "special_favicon" }}
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="{{ .Site.Params.special_favicon.apple_touch }}"
+    />
+      <link
+      rel="icon"
+      type="image/png"
+      sizes="96x96"
+      href="{{ .Site.Params.special_favicon.fav96 }}"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="{{ .Site.Params.special_favicon.fav32 }}"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="{{ .Site.Params.special_favicon.fav16 }}"
+    />
+    <link rel="manifest" href="{{ .Site.Params.special_favicon.manifest }}" />
+    <link
+      rel="mask-icon"
+      href="{{ .Site.Params.special_favicon.mask_icon }}"
+      color="{{ .Site.Params.special_favicon.mask_icon_color }}"
+    />
+    <meta
+      name="theme-color"
+      content="{{ .Site.Params.special_favicon.theme_color }}"
+    />
+    {{ else }}
+    <link rel="icon" type="image/png" href="{{ .Site.Params.favicon }}" />
+  {{ end }}
+
+  {{ with .Site.Params.google_analytics }}
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', '{{ . }}');
+    </script>
+  {{ end }}
+  {{ with .Site.Params.favicon }} <link rel="icon" href="{{ . | relURL }}"> {{ end }}
+
+  {{ if .IsHome }}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alex Monro",
+    "description": "Alex Monro is an Australian violist, harpist, composer, and performer. Discover his concerts, compositions, galleries, videos, and collaborations. Follow him on Instagram @alexmonro.music and watch him on Youtube @alexmonro_music to keep out to date with his projects and collaborations.",
+    "url": "https://alexmonro.net/",
+    "sameAs": [
+      "https://instagram.com/alexmonro.music",
+      "https://www.youtube.com/@alexmonro_music"
+    ],
+    "email": "mailto:alex@alexmonro.net"
+  }
+  </script>
+  {{ end }}
+</head>

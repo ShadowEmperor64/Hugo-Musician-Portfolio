@@ -1,0 +1,199 @@
+/* ============================================================
+   OVERLAY
+============================================================ */
+#swipebox-overlay {
+    position: fixed !important;
+    inset: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    background: #0d0d0d !important;
+    overflow: hidden !important;
+}
+
+/* ============================================================
+   SLIDE – clip everything that tries to go under the bars
+============================================================ */
+#swipebox-slider .slide {
+    position: relative !important;
+    display: inline-block !important;
+    vertical-align: top !important;
+    height: 100% !important;
+    width: 100% !important;
+    text-align: center !important;
+    overflow: hidden !important;          /* critical – clips any overspill */
+}
+
+#swipebox-slider .slide::before {
+    display: none !important;
+}
+
+/* ============================================================
+   IMAGE – immediate safe bounds via CSS variables
+   JS then centres and sizes precisely once natural dimensions
+   are known. These rules prevent the “full-page flash”.
+============================================================ */
+#swipebox-slider .slide img {
+    position: absolute !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+
+    /* Safe zone from the measured bars */
+    top: var(--image-top, 125px) !important;
+    max-height: calc(100% - var(--image-top, 90px) - var(--image-bottom, 100px)) !important;
+
+    width: auto !important;
+    height: auto !important;
+    max-width: 100% !important;
+
+    object-fit: contain !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    z-index: 1 !important;                /* under the bars */
+}
+
+/* Kill the old fixed-line rules so they can never fight the JS */
+#swipebox-slider.description-lines-1 .slide img,
+#swipebox-slider.description-lines-2 .slide img,
+#swipebox-slider.description-lines-3 .slide img {
+    top: var(--image-top, 90px) !important;
+    max-height: calc(100% - var(--image-top, 90px) - var(--image-bottom, 100px)) !important;
+}
+
+/* ============================================================
+   TOP BAR
+============================================================ */
+#swipebox-top-bar {
+    position: absolute !important;
+    top: 0 !important;
+    bottom: auto !important;
+    transform: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    box-sizing: border-box !important;
+    padding: 12px 60px !important;
+    width: 100% !important;
+    background-color: #0d0d0d !important;
+    z-index: 10000 !important;
+}
+
+/* ============================================================
+   BOTTOM BAR
+============================================================ */
+#swipebox-bottom-bar {
+    position: absolute !important;
+    bottom: 0px !important;
+    top: auto !important;
+    transform: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding-bottom: 50px !important;   /* arrow strip */
+    padding-top: 5px !important;
+    background-color: #0d0d0d !important;
+    z-index: 10000 !important;
+}
+
+/* ============================================================
+   TEXT
+============================================================ */
+#swipebox-title,
+#swipebox-description {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    width: 100% !important;
+    white-space: normal !important;
+    line-height: 1.5 !important;
+    overflow-wrap: break-word;
+    text-align: center;
+}
+
+/* ============================================================
+   ARROWS – left / right edges, vertically centred in the
+   50 px bottom strip (aligned with bottom-bar text)
+============================================================ */
+#swipebox-arrows {
+    position: fixed !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 50px !important;
+    min-height: 50px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    z-index: 100000 !important;
+    pointer-events: none !important;
+}
+
+#swipebox-prev,
+#swipebox-next {
+    position: absolute !important;
+    top: 0 !important;
+    width: 50px !important;
+    height: 50px !important;
+    pointer-events: auto !important;
+}
+
+#swipebox-prev { left: 0 !important; }
+#swipebox-next { right: 0 !important; }
+
+/* ============================================================
+   TEXT SELECTION
+============================================================ */
+#swipebox-title,
+#swipebox-description {
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+    user-select: text !important;
+    -webkit-touch-callout: default !important;
+    cursor: text !important;
+    pointer-events: auto !important;
+}
+#swipebox-title *,
+#swipebox-description * {
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+    user-select: text !important;
+}
+
+/* ============================================================
+   MOBILE IMAGE SAFETY – NEVER COVERED BY TOP BAR (≤ 767 px)
+============================================================ */
+@media only screen and (max-width: 767px) {
+
+    #swipebox-slider .slide {
+        overflow: hidden !important;
+    }
+
+    #swipebox-slider .slide img {
+        /* Hard floor – image can never start higher than 120 px */
+        top: max(var(--image-top, 200px), 120px) !important;
+        max-height: calc(100% - max(var(--image-top, 120px), 120px) - var(--image-bottom, 140px)) !important;
+        z-index: 1 !important;
+    }
+
+    #swipebox-slider.description-lines-1 .slide img,
+    #swipebox-slider.description-lines-2 .slide img,
+    #swipebox-slider.description-lines-3 .slide img {
+        top: max(var(--image-top, 120px), 120px) !important;
+        max-height: calc(100% - max(var(--image-top, 120px), 120px) - var(--image-bottom, 140px)) !important;
+    }
+    #swipebox-title {
+        width: 80% !important;  
+        padding: 0 !important;
+        position: absolute;
+        right: 10%;
+        left: 10%;
+    }
+    #swipebox-description {
+        width: 85% !important;
+    }
+}

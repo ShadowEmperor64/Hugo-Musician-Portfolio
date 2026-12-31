@@ -1,0 +1,47 @@
+<section class="menu menu-fix" id="menu">
+  <nav>
+    <div class="menu-container">
+      <!-- Burger LEFT -->
+      <div class="hamburger-menu">
+        <label for="menu-toggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </div>
+      <!-- Desktop menu (hidden on mobile) -->
+      <ul class="desktop-menu list-inline mb-0" id="desktop-menu">
+        {{ range .Site.Menus.main }}
+        <li class="menu-item hvr-underline-from-left {{ .Weight }}">
+          <a href="{{ .URL }}">{{ .Name }}</a>
+        </li>
+        {{ end }}
+      </ul>
+
+      <!-- Social icons RIGHT -->
+      <ul class="menu-icons list-inline mb-0 me-3">
+        {{ range $.Site.Params.social }}
+        <li>
+          <a href="{{ .link | safeURL }}" target="_blank" rel="noreferrer">
+            <i class="{{ .icon }} menu-icon fa-2x" aria-label="{{ .alt }}"></i>
+          </a>
+        </li>
+        {{ end }}
+      </ul>
+    </div>
+
+    <!-- Hidden checkbox -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+
+    <!-- Mobile menu – NOW INSIDE nav, so it inherits fixed positioning context -->
+    <div class="mobile-menu" aria-hidden="true">
+      <ul class="mobile-menu-list">
+        {{ range .Site.Menus.main }}
+        <li class="mobile-menu-item">
+          <a href="{{ .URL }}">{{ .Name }}</a>
+        </li>
+        {{ end }}
+      </ul>
+    </div>
+  </nav>
+</section>

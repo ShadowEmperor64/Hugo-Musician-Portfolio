@@ -1,0 +1,28 @@
+<section class="header_contact" id="header">
+  {{ if .Site.Params.enable_logo }}
+  <div class="logo">
+    <img
+      class="img-fluid"
+      src="{{ .Site.Params.logo_light | relURL }}"
+    />
+  </div>
+  {{ end }} {{ with hugo.Data.content.hero }}
+  <div class="hero-image">
+ <img src="/images/header_contact.webp" alt="background" loading="eager"/>
+  </div>
+  <div class="container">
+    <div class="row content">
+      <div
+        class="head-container"
+      >
+        <div class="head-holder">
+          <h1 class="introduction">{{ $.Title | markdownify | emojify }}</h1>
+        </div>
+      </div>
+    </div>
+  </div>
+  {{ end }}
+</section>
+
+
+

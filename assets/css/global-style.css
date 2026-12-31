@@ -1,0 +1,389 @@
+/* =====================================================================
+   1. GLOBAL BASE STYLES, CONTENT, FORMS, CONCERTS AND BUTTONS
+   ===================================================================== */
+
+/*--------------------------------
+
+   Start Preloader & General Styling
+----------------------------------*/
+
+html {
+  height: 100%;
+  text-align: justify;
+}
+h1 {
+  font-size: 2rem;
+}
+
+* {
+  outline: none;
+}
+
+body {
+  font-family: 'Rubik', sans-serif;
+  height: 100%;
+}
+
+#page-wrapper {
+  overflow-x: hidden;
+  min-height: 100dvh;           /* move height constraints here if needed */
+}
+
+h2 {
+  text-align: left;
+}
+
+.album-image {
+  float: left;
+  width: 35%;
+  margin-right: 35px;
+  border-radius: 20px;
+}
+
+.rep-image1 {
+  float: left;
+  width: 35%;
+  margin-right: 5%;
+  border-radius: 20px;
+}
+
+.rep-image2 {
+  float: right;
+  width: 35%;
+  margin-left: 5%;
+  border-radius: 20px;
+}
+
+
+.img-right {
+  float: right;
+  margin: 0 0 1rem 1rem;
+}
+
+.card {
+  margin-bottom: 1.5rem;
+}
+
+
+.contact-form {
+  max-width: 50%;
+  margin: 2.5rem 0 1rem 0;       /* left aligned – no auto margins */
+  font-family: inherit;
+  text-align: left;
+  
+}
+
+
+.form-group {
+  margin-bottom: 1.6rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.required {
+  color: #d32f2f;
+  font-size: 0.9rem;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+input[type="file"] {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 318px;
+}
+
+.name-group .name-fields {
+  display: flex;
+  gap: 1rem;
+}
+
+.name-fields input {
+  flex: 1;
+}
+
+.file-upload small {
+  display: block;
+  margin-top: 0.4rem;
+  color: #ccc;          /* slightly darker than #ccc for readability */
+  font-size: 0.9rem;
+}
+
+#status {
+  margin-top: 1rem;
+  font-weight: 500;
+  min-height: 1.4em;
+}
+
+
+
+.concert-item {
+  display: flex;
+  align-items: stretch;     /* better vertical alignment */
+  gap: 24px;
+  margin-bottom: 100px;
+  flex-wrap: wrap;          /* becomes stacked on very narrow screens */
+}
+
+.concert-image {
+  position: relative;
+  flex-shrink: 0;
+  width: 35%;             /* adjust to taste — 420–520px usually looks good */
+  border-radius: 20px;
+  overflow: hidden;         /* important – keeps children inside rounded corners */
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+
+.concert-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;        /* helps if images have different ratios */
+}
+
+/* ── Date badge ──────────────────────────────────────────────── */
+.date-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 120px;              /* tune this value */
+  height: 120px;
+  background: rgb(15, 15, 15);
+  color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-weight: 800;
+  line-height: 1;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  border-bottom-left-radius: 8px;   /* soft cut corner look */
+  transition: all 0.5s;
+}
+
+.dark-mode .date-badge,
+html.dark-mode .date-badge {     /* both common patterns */
+    background: rgb(255, 255, 255);   /* darker blue */
+    color: rgb(15, 15, 15);           /* slightly softer white */
+    transition: all 0.5s;
+}
+
+.date-badge .month {
+  font-size: 1.1rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+  transition: all 0.5s;
+}
+
+
+.date-badge .day {
+  font-size: 2.4rem;
+  line-height: 0.9;
+}
+
+/* Optional: subtle overlay behind badge (looks more premium) */
+.concert-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.15) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+/* Info side */
+.concert-info {
+  flex: 1;
+  padding: 8px 0;           /* a bit of breathing room */
+}
+
+.concert-info h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.65rem;
+  line-height: 1.15;
+}
+
+.concert-info p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+/* Example CSS rules for a button class */
+/* Default (light mode) */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(15, 15, 15);     /* blue */
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    font-weight: 700;
+    transition: all 0.5s;
+}
+
+.btn:hover {
+    background-color: #003675c4;
+    color: white;
+    text-decoration: none;
+}
+
+/* Dark mode */
+.dark-mode .btn,
+html.dark-mode .btn {     /* both common patterns */
+    background-color: rgb(255, 255, 255);   /* darker blue */
+    color: rgb(15, 15, 15);           /* slightly softer white */
+    text-decoration: none;
+}
+
+.dark-mode .btn:hover,
+html.dark-mode .btn:hover {
+    background-color: rgba(126, 165, 255, 0.887);
+    color: rgb(15, 15, 15);
+    text-decoration: none;
+}
+
+.btn-collaborations {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(255, 255, 255, 0);     /* blue */
+    color: rgb(15, 15, 15);
+    text-decoration: none;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    font-weight: 700;
+    transition: all 0.5s;
+}
+
+.btn-collaborations:hover {
+    background-color: #00000000;
+    color: rgb(15, 15, 15, 0.5);
+    text-decoration: none;
+}
+
+/* Dark mode */
+.dark-mode .btn-collaborations,
+html.dark-mode .btn-collaborations {     /* both common patterns */
+    background-color: rgb(15, 15, 15, 0);   /* darker blue */
+    color: rgb(255, 255, 255);           /* slightly softer white */
+}
+
+.dark-mode .btn-collaborations:hover,
+html.dark-mode .btn-collaborations:hover {
+    background-color: rgba(15, 1, 255, 0);
+    color: rgb(255, 255, 255, 0.5);
+    text-decoration: none;
+}
+
+
+
+.btn-spotify {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(33, 33, 33);     /* blue */
+    color:  #1db954;
+    text-decoration: none;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    font-weight: 700;
+    transition: all 0.5s;
+}
+
+.btn-spotify:hover {
+    background-color: rgb(151, 255, 154);
+    color: rgb(15, 15, 15);
+    text-decoration: none;
+}
+
+/* Dark mode */
+.dark-mode .btn-spotify,
+html.dark-mode .btn-spotify {     /* both common patterns */
+    background-color: #1f8643;     /* blue */
+    color:  rgb(33, 33, 33);           /* slightly softer white */
+}
+
+.dark-mode .btn-spotify:hover,
+html.dark-mode .btn-spotify:hover {
+    background-color: rgb(151, 255, 154);
+    color: rgb(15, 15, 15);
+    text-decoration: none;
+}
+
+
+
+.btn-youtube {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #cc181e;     /* blue */
+    color:  #000000;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.5s;
+}
+
+.btn-youtube:hover {
+    background-color: #ff797d;
+    color: rgb(15, 15, 15);
+    text-decoration: none;
+}
+
+/* Dark mode */
+.dark-mode .btn-youtube,
+html.dark-mode .btn-youtube {     /* both common patterns */
+    background-color: #cc181e;     /* blue */
+    color:  #000000;        /* slightly softer white */
+}
+
+.dark-mode .btn-youtube:hover,
+html.dark-mode .btn-youtube:hover {
+    background-color: #ff797d;
+    color: rgb(15, 15, 15);
+    text-decoration: none;
+}
+
+
+.about-image-link img,
+.about-me-images-wrapper img {
+  max-width: 320px;          /* adjust to your taste — prevents huge images */
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;        /* optional – looks nicer */
+}
+
+.about-image-text {
+  font-weight: 650;
+  font-size: 1.4rem;         /* slightly smaller often looks better */
+  color: black;
+  margin-top: 0.75rem;
+  line-height: 1.3;
+}
+.about-image-link .about-image-text {
+  color: black;       /* makes text black */
+  text-decoration: none; /* removes underline if any */
+}
