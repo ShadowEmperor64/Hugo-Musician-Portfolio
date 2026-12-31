@@ -4,7 +4,9 @@ currently tested with hugo v0.173.1
 
 This theme is a customizable portfolio for musicians, based loosely off the port-hugo theme by tylersayshi. The example demo site for this theme is: https://alexmonro.net.
 
-![Thumbnail]()
+![Thumbnail](https://github.com/ShadowEmperor64/Hugo-Musician-Portfolio/blob/main/images/Hero_Landing.png)
+
+![Screenshot](https://github.com/ShadowEmperor64/Hugo-Musician-Portfolio/blob/main/images/Image_Section.png)
 
 ## Features
 
