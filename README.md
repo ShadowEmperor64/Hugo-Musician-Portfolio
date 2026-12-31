@@ -23,7 +23,7 @@ This theme is a customizable portfolio for musicians, based loosely off the port
 hugo new site your-site-name # if you already have a site ignore this line and the next
 cd your-site-name
 cd themes
-git submodule add https://github.com/ShadowEmperor64/hugo-musician-portfolio-theme themes/hugo-musician-portfolio-theme
+git submodule add https://github.com/ShadowEmperor64/hugo-musician-portfolio themes/hugo-musician-portfolio
 cd ..
 hugo serve
 ```
