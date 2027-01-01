@@ -81,7 +81,7 @@
 ============================================================ */
 #swipebox-bottom-bar {
     position: absolute !important;
-    bottom: 0 !important;
+    bottom: 0px !important;
     top: auto !important;
     transform: none !important;
     height: auto !important;
@@ -162,4 +162,38 @@
     -moz-user-select: text !important;
     -ms-user-select: text !important;
     user-select: text !important;
+}
+
+/* ============================================================
+   MOBILE IMAGE SAFETY – NEVER COVERED BY TOP BAR (≤ 767 px)
+============================================================ */
+@media only screen and (max-width: 767px) {
+
+    #swipebox-slider .slide {
+        overflow: hidden !important;
+    }
+
+    #swipebox-slider .slide img {
+        /* Hard floor – image can never start higher than 120 px */
+        top: max(var(--image-top, 200px), 120px) !important;
+        max-height: calc(100% - max(var(--image-top, 120px), 120px) - var(--image-bottom, 140px)) !important;
+        z-index: 1 !important;
+    }
+
+    #swipebox-slider.description-lines-1 .slide img,
+    #swipebox-slider.description-lines-2 .slide img,
+    #swipebox-slider.description-lines-3 .slide img {
+        top: max(var(--image-top, 120px), 120px) !important;
+        max-height: calc(100% - max(var(--image-top, 120px), 120px) - var(--image-bottom, 140px)) !important;
+    }
+    #swipebox-title {
+        width: 80% !important;  
+        padding: 0 !important;
+        position: absolute;
+        right: 10%;
+        left: 10%;
+    }
+    #swipebox-description {
+        width: 85% !important;
+    }
 }

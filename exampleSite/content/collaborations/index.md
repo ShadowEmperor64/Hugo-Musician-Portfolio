@@ -5,7 +5,7 @@ keywords: ["..."] #Replace
 
 {{< header-collaborations >}}
 
-<!-- Replace "replace_collaboration_url" with url of collaboration url, and "Collaboration Name" with the name of the collaboration. Replace collaboration_image.webp with the collaboration image, located at static/images.-->
+<!-- Replace "replace_collaboration_url" with url of collaboration url, and "Collaboration Name" with the name of the collaboration. Replace collaboration_image.webp with the collaboration image.-->
 
 <div class="collaborations-grid">
   <div class="grid-container">

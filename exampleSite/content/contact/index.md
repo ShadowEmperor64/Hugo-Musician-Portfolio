@@ -7,7 +7,7 @@ keywords: ["..."] #replace
 
 {{< header-contact >}}
 
-<!-- Replace Example Text and replace mailto address. Replace contact_picture.webp, found at themes/musician-portfolio/static/images  -->
+<!-- Replace Example Text and replace mailto address. Replace contact_picture.webp -->
 <div class="hide-on-mobile">
   <img style="float: right; width: 50%; margin-right: -5%; border-radius: 20px;" src="/images/contact_picture.webp" />
 </div>

@@ -81,9 +81,6 @@
   
    <link rel="icon" href="/images/favicon.png"> 
 
-  <script src="/js/custom-swipebox-init.js"></script>
-  
-
   
 </head>
 <body>
@@ -536,7 +533,7 @@
 						
 
 						
-							data-description="Canon EOS R3 + RF70-200mm F2.8 L IS USM<br/>200mm 
+							data-description="Canon EOS R3 + RF70-200mm F2.8 L IS USM, 200mm, 
 								
 								
 
@@ -547,8 +544,7 @@
 									
 										f/3.5
 									
-								
-							1/1000sec  ISO 4000"
+								, 1/1000 sec, ISO 4000"
 						
 
 						
@@ -667,7 +663,7 @@
 						
 
 						
-							data-description="Canon EOS R3 + RF70-200mm F2.8 L IS USM<br/>200mm 
+							data-description="Canon EOS R3 + RF70-200mm F2.8 L IS USM, 200mm, 
 								
 								
 
@@ -678,8 +674,7 @@
 									
 										f/3.5
 									
-								
-							1/1000sec  ISO 4000"
+								, 1/1000 sec, ISO 4000"
 						
 
 						
@@ -964,8 +959,17 @@
 				
 
 				swipeboxInstance = $('.galleryImg').swipebox(
-					$.extend({},
-						{  }
+					$.extend(
+						{},
+						{  },
+						{
+							
+							removeBarsOnMobile: false,
+							removeBottomBarOnMobile: false,
+
+							
+							hideBarsDelay: 0
+						}
 					)
 				);
 				previewFilters.reveal();
@@ -1081,6 +1085,12 @@
 <script src="/js/contact.min.js"></script>
 
 <script src="/js/hugrid.custom.min.js"></script>
+
+<script
+    src="/js/swipebox-dynamic-sizing.min.js"
+    integrity=""
+    defer
+></script>
 
 <script src="/js/countdown.min.js"></script>
 

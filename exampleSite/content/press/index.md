@@ -8,7 +8,7 @@ keywords: ["...."] #Replace
 <div style="height: 50px;"></div>
 
 
-<!-- Replace article_url with the url of the article. Replace Article_image.webp, found in /static/images/. Replace News Source, Author, Article Name, Quotes.  -->
+<!-- Replace article_url with the url of the article. Replace Article_image.webp. Replace News Source, Author, Article Name, Quotes.  -->
 <div class="collaborations-grid">
   <div class="grid-container">
     <div class="collab-item">

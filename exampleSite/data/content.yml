@@ -10,14 +10,14 @@ hero:
     - 'Text'
 
   # hero background image
-  bg_image: 'images/background.webp' # Found in static/images
+  bg_image: 'images/background.webp' # Replace Image
 description: "Website search Description"
 
 announcements:
   - title: "Tickets on sale"
     message: "Announcement Countdown Details"
     eventDate: "2999-12-31T23:00:00+10:00"
-    image: "images/Announcement.webp" #Found in static/images
+    image: "images/Announcement.webp" #Replace Image
     buttonText: "More Details"
     buttonURL: "" #Relevant linking
 
@@ -25,28 +25,28 @@ announcements:
 about:
   enable: true
   images:
-    - src: 'images/biography.png'
+    - src: 'images/biography.png' #Replace Image
       link: '/biography'
       text: 'Biography'
-    - src: 'images/concerts.png'
+    - src: 'images/concerts.png' #Replace Image
       link: '/concerts'
       text: 'Concerts'
-    - src: 'images/compositions.png'
+    - src: 'images/compositions.png' #Replace Image
       link: '/compositions'
       text: 'Compositions'
-    - src: 'images/videos.png'
+    - src: 'images/videos.png' #Replace Image
       link: '/videos'
       text: 'Videos'
-    - src: 'images/gallery.png'
+    - src: 'images/gallery.png' #Replace Image
       link: '/gallery'
       text: 'Concert Gallery'   
-    - src: 'images/ensembles.png'
+    - src: 'images/ensembles.png' #Replace Image
       link: '/collaborations'
       text: 'Collaborations'
-    - src: 'images/press.png'
+    - src: 'images/press.png' #Replace Image
       link: '/press'
       text: 'Press'
-    - src: 'images/repertoire.png'
+    - src: 'images/repertoire.png' #Replace Image
       link: '/repertoire'
       text: 'Repertoire'
   content: Example Text -- For inquiries about <strong> performances</strong>, <strong>composition commissions</strong>, or <strong>collaborations</strong>, <strong>[contact me here.](/contact) </strong> -- 

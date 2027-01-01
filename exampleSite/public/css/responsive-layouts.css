@@ -1026,3 +1026,10 @@ h5[style*="margin-right: 50%"] {
         margin-bottom: 0px;
     }
 }
+
+@media (max-width: 991px) {
+    .countdown {
+        margin-bottom: 12px;
+        margin-top: 12px;
+    }
+}

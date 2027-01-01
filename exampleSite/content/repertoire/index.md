@@ -4,7 +4,7 @@ keywords: ["..."] #Replace
 ---
 
 {{< header-repertoire >}}
-<!-- Replace repertoire_images.webp found in /static/images -->
+<!-- Replace repertoire_images.webp. -->
 <div style="overflow: auto;">
   <img 
     src="/images/repertoire_images.webp" 
